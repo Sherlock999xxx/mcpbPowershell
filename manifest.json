@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schemas.anthropic.com/mcpb/manifest-0.1.json",
+  "manifest_version": "0.1",
+  "name": "mcpb-claude-extension",
+  "version": "1.0.0",
+  "description": "Full PowerShell and CMD access for Claude Desktop",
+  "author": {
+    "name": "Claude",
+    "email": "noreply@anthropic.com"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "binary",
+    "entry_point": "./mcpb-server.exe",
+    "mcp_config": {
+      "command": "./mcpb-server.exe",
+      "args": []
+    }
+  },
+  "tools": [
+    {
+      "name": "execute-powershell",
+      "description": "Execute PowerShell commands with full system access"
+    },
+    {
+      "name": "execute-cmd",
+      "description": "Execute CMD commands with full system access"
+    },
+    {
+      "name": "system-info",
+      "description": "Get Windows system information"
+    }
+  ],
+  "compatibility": {
+    "platforms": ["win32"],
+    "architecture": ["x64"],
+    "mcp_version": ">=2024-11-05"
+  },
+  "keywords": [
+    "powershell",
+    "cmd",
+    "windows",
+    "system",
+    "terminal"
+  ]
+}

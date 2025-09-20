@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mcpb-claude-extension": {
+      "command": "C:\\Users\\Dev\\.claude\\mcpb-claude-extension\\mcpb-server.exe",
+      "args": [],
+      "env": {}
+    }
+  }
+}
